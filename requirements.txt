@@ -1,7 +1,5 @@
-@"
 streamlit
-joblib
-scikit-learn
-numpy
 pandas
-"@ | Set-Content requirements.txt
+numpy
+scikit-learn
+joblib
