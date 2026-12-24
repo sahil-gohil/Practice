@@ -12,7 +12,7 @@ model = joblib.load(BASE_DIR / "LogisticRegression_heart.pkl")
 scaler = joblib.load(BASE_DIR / "scaler.pkl")
 expected_columns = joblib.load(BASE_DIR / "Columns.pkl")
 
-st.title("Heart Stroke Prediction by akarsh")
+st.title("Heart Stroke Prediction by Sahil.")
 st.markdown("Provide the following details to check your heart stroke risk:")
 
 # Collect user input
