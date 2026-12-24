@@ -1,11 +1,16 @@
 import streamlit as st
 import pandas as pd
+import numpy as np
 import joblib
+from pathlib import Path
+
+# Get the directory containing app.py
+BASE_DIR = Path(__file__).resolve().parent
 
 # Load saved model, scaler, and expected columns
-model = joblib.load("LogisticRegression_heart.pkl")
-scaler = joblib.load("scaler.pkl")
-expected_columns = joblib.load("columns.pkl")
+model = joblib.load(BASE_DIR / "LogisticRegression_heart.pkl")
+scaler = joblib.load(BASE_DIR / "scaler.pkl")
+expected_columns = joblib.load(BASE_DIR / "Columns.pkl")
 
 st.title("Heart Stroke Prediction by akarsh")
 st.markdown("Provide the following details to check your heart stroke risk:")
